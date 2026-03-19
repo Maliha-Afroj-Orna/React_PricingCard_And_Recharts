@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Ayaan Rahman",
+    "marks": { "physics": 78, "chemistry": 82, "math": 90 }
+  },
+  {
+    "id": 2,
+    "name": "Nusrat Jahan",
+    "marks": { "physics": 65, "chemistry": 70, "math": 72 }
+  },
+  {
+    "id": 3,
+    "name": "Fahim Ahmed",
+    "marks": { "physics": 88, "chemistry": 91, "math": 85 }
+  },
+  {
+    "id": 4,
+    "name": "Tanjim Hasan",
+    "marks": { "physics": 55, "chemistry": 60, "math": 58 }
+  },
+  {
+    "id": 5,
+    "name": "Mehjabin Islam",
+    "marks": { "physics": 92, "chemistry": 89, "math": 95 }
+  },
+  {
+    "id": 6,
+    "name": "Siam Hossain",
+    "marks": { "physics": 74, "chemistry": 76, "math": 80 }
+  },
+  {
+    "id": 7,
+    "name": "Tasnim Akter",
+    "marks": { "physics": 81, "chemistry": 79, "math": 84 }
+  },
+  {
+    "id": 8,
+    "name": "Rafsan Karim",
+    "marks": { "physics": 67, "chemistry": 73, "math": 69 }
+  },
+  {
+    "id": 9,
+    "name": "Jannat Chowdhury",
+    "marks": { "physics": 90, "chemistry": 88, "math": 93 }
+  },
+  {
+    "id": 10,
+    "name": "Imran Mahmud",
+    "marks": { "physics": 60, "chemistry": 65, "math": 62 }
+  }
+]

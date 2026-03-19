@@ -1,0 +1,63 @@
+[
+  {
+    "id": "basic",
+    "name": "Basic Plan",
+    "price": "$29.99/Month",
+    "currency": "USD",
+    "description": "Great for simple apps and MVPs",
+    "deliveryTime": "5-7 days",
+    "features": [
+      "Basic MERN stack setup",
+      "Responsive design (mobile & tablet)",
+      "User authentication (login/register)",
+      "Deployment support (Vercel/Render)",
+      "7 days post-delivery support"
+    ],
+    "popular": false
+  },
+  {
+    "id": "standard",
+    "name": "Standard Plan",
+    "price": "$49.99/Month",
+    "currency": "USD",
+    "description": "Perfect for growing applications",
+    "deliveryTime": "10-14 days",
+    "features": [
+      "Everything in Basic",
+      "Modern UI/UX design",
+      "Role-based authentication (Admin/User)",
+      "Admin dashboard panel",
+      "REST API integrations (3rd party)",
+      "File/image upload system",
+      "Advanced form handling",
+      "Database optimization & indexing",
+      "Performance optimization",
+      "14 days post-delivery support"
+    ],
+    "popular": false
+  },
+  {
+    "id": "advanced",
+    "name": "Advanced Plan",
+    "price": "$99.99/Month",
+    "currency": "USD",
+    "description": "Best for scalable, production-ready apps",
+    "deliveryTime": "3-4 weeks",
+    "features": [
+      "Everything in Standard",
+      "Scalable and modular architecture",
+      "Real-time features (chat/notifications)",
+      "Payment gateway integration",
+      "Advanced security (JWT, rate limiting, validation)",
+      "State management (Redux/Context)",
+      "Server-side rendering (Next.js optional)",
+      "CI/CD pipeline setup",
+      "Cloud deployment & configuration",
+      "Advanced analytics/dashboard",
+      "Custom API development",
+      "Code documentation",
+      "30 days post-delivery support"
+    ],
+    "popular": true
+  }
+]
